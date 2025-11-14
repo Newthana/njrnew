@@ -1,0 +1,445 @@
+[2025-09-06 11:46:09] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:46:24] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:47:23] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:48:14] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:48:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:49:03] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:49:03] [User test123 requested registration] registration_request
+[2025-09-06 11:50:09] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:50:09] [User test123 requested registration] registration_request
+[2025-09-06 11:51:22] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:51:23] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 11:51:30] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:51:31] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 11:54:23] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:54:23] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 11:57:02] [INFO] LINE configuration loaded successfully
+[2025-09-06 11:57:29] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:57:29] [User test-user-456 requested registration] registration_request
+[2025-09-06 11:57:50] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:57:50] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 11:57:53] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:57:53] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 11:57:56] [INFO] LINE configuration loaded successfully
+[2025-09-06 18:57:57] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:04:01] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:04:01] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:04:01] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:04:10] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:04:10] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:04:15] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:04:16] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:04:30] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:04:30] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:04:59] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:04:59] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:04:59] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 12:05:01] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:05:02] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:05:02] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 12:05:04] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:05:04] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:05:04] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 12:06:27] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:06:27] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:06:34] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:06:35] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:08:00] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:08:01] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:08:01] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 1] registration_success
+[2025-09-06 12:08:56] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:08:56] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:16:15] [INFO] LINE configuration loaded successfully
+[2025-09-06 12:16:20] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:16:21] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:16:21] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:16:23] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:16:24] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:16:26] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:16:26] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:19:04] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:19:04] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:19:11] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:19:11] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:19:11] [Failed to assign Rich Menu to user U490f0175d322d2d8748e0bb296907906: Unknown error] rich_menu_error
+[2025-09-06 19:19:11] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 1] registration_success
+[2025-09-06 12:19:16] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:19:16] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:19:16] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:20:09] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:20:10] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:20:14] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:20:14] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:20:14] [Failed to assign Rich Menu to user U490f0175d322d2d8748e0bb296907906: Unknown error] rich_menu_error
+[2025-09-06 19:20:14] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 1] registration_success
+[2025-09-06 12:20:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:20:38] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:20:38] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 12:20:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:20:39] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:20:39] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:26:27] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:26:27] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-06 12:26:28] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:26:29] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-06 19:26:29] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:26:30] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-06 12:26:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:26:37] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:26:37] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:26:46] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:26:46] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:26:50] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:26:50] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:26:51] [Failed to assign Rich Menu to user U490f0175d322d2d8748e0bb296907906: Unknown error] rich_menu_error
+[2025-09-06 19:26:51] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 1] registration_success
+[2025-09-06 12:28:51] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:28:51] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-06 12:28:53] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:28:53] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-06 19:28:54] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:28:54] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-06 12:29:01] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:29:01] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:29:01] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:29:11] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:29:12] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:29:12] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:29:41] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:29:42] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:29:42] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 12:29:43] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:29:43] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:29:43] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:32:22] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:32:22] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-06 12:32:23] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:32:23] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-06 19:32:24] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:32:24] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-06 12:32:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:32:39] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 19:32:39] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 12:32:43] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:32:43] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 12:32:48] [INFO] LINE configuration loaded successfully
+[2025-09-06 19:32:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 13:21:40] [INFO] LINE configuration loaded successfully
+[2025-09-06 20:21:40] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-06 13:21:45] [INFO] LINE configuration loaded successfully
+[2025-09-06 20:21:45] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-06 20:21:45] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 20:21:45] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-06 13:21:51] [INFO] LINE configuration loaded successfully
+[2025-09-06 20:21:52] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 20:21:52] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 13:21:57] [INFO] LINE configuration loaded successfully
+[2025-09-06 20:21:58] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 13:22:12] [INFO] LINE configuration loaded successfully
+[2025-09-06 20:22:12] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 14:25:40] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:25:41] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:25:41] [Failed to assign Rich Menu to user U490f0175d322d2d8748e0bb296907906: Unknown error] rich_menu_error
+[2025-09-06 21:25:41] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 26] registration_success
+[2025-09-06 14:25:49] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:25:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:25:49] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:32:20] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:32:21] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:32:21] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:32:22] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:32:22] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:32:22] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 14:42:49] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:42:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:42:49] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:42:51] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:42:51] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:42:53] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:42:54] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:42:54] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 14:43:32] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:32] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-06 14:43:33] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:33] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-06 21:43:33] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:43:33] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-06 14:43:35] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:35] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:43:35] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:43:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:39] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 14:43:54] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:54] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 14:43:59] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:43:59] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:44:00] [Failed to assign Rich Menu to user U490f0175d322d2d8748e0bb296907906: Unknown error] rich_menu_error
+[2025-09-06 21:44:00] [User U490f0175d322d2d8748e0bb296907906 registered successfully as tenant 26] registration_success
+[2025-09-06 14:44:06] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:44:06] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:44:06] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-06 14:44:07] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:44:07] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:44:07] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:44:53] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:44:54] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:47:47] [INFO] LINE configuration loaded successfully
+[2025-09-06 14:47:51] [INFO] LINE configuration loaded successfully
+[2025-09-06 14:50:47] [INFO] LINE configuration loaded successfully
+[2025-09-06 14:50:52] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:50:52] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:52:07] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:52:08] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:55:13] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:55:14] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:57:47] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:57:48] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:57:48] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 14:58:10] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:58:10] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 14:58:17] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:58:17] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 21:58:17] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-06 14:58:23] [INFO] LINE configuration loaded successfully
+[2025-09-06 21:58:24] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:02:36] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:36] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:02:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:37] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:02:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:37] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:02:38] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:38] [Unknown postback action: action=maintenance_type&type=aircon] unknown_postback
+[2025-09-06 15:02:38] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:38] [Unknown postback action: action=maintenance_type&type=electrical] unknown_postback
+[2025-09-06 15:02:38] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:38] [Unknown postback action: action=maintenance_type&type=door_window] unknown_postback
+[2025-09-06 15:02:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:39] [Unknown postback action: action=maintenance_type&type=other] unknown_postback
+[2025-09-06 15:02:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:02:39] [Unknown postback action: action=maintenance_type&type=door_window] unknown_postback
+[2025-09-06 15:05:16] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:16] [Unknown postback action: action=maintenance_type&type=other] unknown_postback
+[2025-09-06 15:05:20] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:21] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:05:21] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 15:05:27] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:27] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:05:33] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:34] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:05:36] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:36] [Unknown postback action: action=maintenance_type&type=other] unknown_postback
+[2025-09-06 15:05:36] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:36] [Unknown postback action: action=maintenance_type&type=other] unknown_postback
+[2025-09-06 15:05:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:37] [Unknown postback action: action=maintenance_type&type=other] unknown_postback
+[2025-09-06 15:05:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:37] [Unknown postback action: action=maintenance_type&type=door_window] unknown_postback
+[2025-09-06 15:05:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:39] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:05:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:39] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:05:39] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:05:39] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 22:05:39] [Unknown postback action: action=maintenance_type&type=water] unknown_postback
+[2025-09-06 15:06:55] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:06:56] [INFO] API Success: https://api.line.me/v2/bot/profile/Ud6382a11814c87a80fa6072bfc84c007 (HTTP 200)
+[2025-09-06 22:06:56] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:06:56] [User Ud6382a11814c87a80fa6072bfc84c007 followed the account] user_follow
+[2025-09-06 15:06:59] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:07:00] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:07:00] [User Ud6382a11814c87a80fa6072bfc84c007 requested registration] registration_request
+[2025-09-06 15:07:07] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:07:07] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:07:11] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:07:12] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:07] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:07] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:08:07] [User Ud6382a11814c87a80fa6072bfc84c007 requested help] help_request
+[2025-09-06 15:08:14] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:14] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:33] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:33] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:41] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:41] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:08:42] [Failed to assign Rich Menu to user Ud6382a11814c87a80fa6072bfc84c007: Unknown error] rich_menu_error
+[2025-09-06 22:08:42] [User Ud6382a11814c87a80fa6072bfc84c007 registered successfully as tenant 27] registration_success
+[2025-09-06 15:08:46] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:46] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:48] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:49] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:50] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:08:57] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:08:58] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:09:11] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:09:11] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:09:13] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:09:14] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:09:19] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:09:19] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:09:37] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:09:37] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:09:42] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:09:42] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:16:09] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:16:10] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:16:14] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:16:14] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:16:18] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:16:18] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:16:49] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:16:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 22:16:49] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-06 15:16:55] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:28:29] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:29:01] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:29:06] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:30:28] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:30:28] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:35:25] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:35:26] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:35:43] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:35:47] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:38:55] [INFO] LINE configuration loaded successfully
+[2025-09-06 15:44:32] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:44:33] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:44:50] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:44:50] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:47:15] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:47:15] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:47:33] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:47:33] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:49:16] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:49:16] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:51:02] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:51:02] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:52:18] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:52:18] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:53:22] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:53:22] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:55:07] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:55:07] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:57:12] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:57:12] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:57:52] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:57:52] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 15:58:31] [INFO] LINE configuration loaded successfully
+[2025-09-06 22:58:31] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-06 16:02:20] [INFO] LINE configuration loaded successfully
+[2025-09-06 23:02:20] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 07:56:29] [INFO] LINE configuration loaded successfully
+[2025-09-07 14:56:29] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 07:56:36] [INFO] LINE configuration loaded successfully
+[2025-09-07 14:56:36] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 09:01:35] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:01:35] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 09:01:52] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:01:52] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 16:01:52] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-07 09:02:01] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:02] [User U490f0175d322d2d8748e0bb296907906 unfollowed the account] user_unfollow
+[2025-09-07 09:02:11] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:12] [INFO] API Success: https://api.line.me/v2/bot/profile/U490f0175d322d2d8748e0bb296907906 (HTTP 200)
+[2025-09-07 16:02:12] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 16:02:13] [User U490f0175d322d2d8748e0bb296907906 followed the account] user_follow
+[2025-09-07 09:02:19] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:19] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 16:02:19] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-07 09:02:23] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:23] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 16:02:23] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-07 09:02:27] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:28] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 09:02:38] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:39] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 09:02:45] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:45] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-07 09:02:55] [INFO] LINE configuration loaded successfully
+[2025-09-07 16:02:56] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:13] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:14] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:14] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-08 21:06:25] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:25] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:25] [User U490f0175d322d2d8748e0bb296907906 requested help] help_request
+[2025-09-08 21:06:27] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:27] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:27] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-08 21:06:29] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:29] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:29] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-08 21:06:31] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:31] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 21:06:31] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-08 21:06:34] [INFO] LINE configuration loaded successfully
+[2025-09-08 21:06:34] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:01:07] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:01:07] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:05:12] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:05:13] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:12:26] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:12:34] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:12:34] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:19] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:19] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:19] [User U490f0175d322d2d8748e0bb296907906 requested registration] registration_request
+[2025-09-08 22:14:41] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:42] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:44] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:44] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:46] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:48] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:49] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:51] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:14:51] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:14:51] [User U490f0175d322d2d8748e0bb296907906 requested contact info] contact_request
+[2025-09-08 22:18:50] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:18:50] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:18:52] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:18:52] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:18:53] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:20:40] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:21:10] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:21:10] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:23:22] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:23:23] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:50:06] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:50:09] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:50:17] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:50:27] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:50:27] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:50:35] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:50:36] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:50:36] [User U16a440d1adb295d00f3d1361c6997563 requested registration] registration_request
+[2025-09-08 22:51:55] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:51:55] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:51:55] [User Ub6a845fbf97c7a00b03b616c16525a82 requested registration] registration_request
+[2025-09-08 22:52:07] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:52:08] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:52:31] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:52:32] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:52:42] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:54:53] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:55:40] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:55:40] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:55:41] [Failed to assign Rich Menu to user Ub6a845fbf97c7a00b03b616c16525a82: Unknown error] rich_menu_error
+[2025-09-08 22:55:41] [User Ub6a845fbf97c7a00b03b616c16525a82 registered successfully as tenant 26] registration_success
+[2025-09-08 22:56:05] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:56:05] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:56:05] [User Ub6a845fbf97c7a00b03b616c16525a82 requested help] help_request
+[2025-09-08 22:56:30] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:56:30] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:56:42] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:56:42] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:56:50] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:56:50] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:57:05] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:57:05] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:57:19] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:57:19] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:57:36] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:57:36] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:57:53] [INFO] LINE configuration loaded successfully
+[2025-09-08 22:57:53] [INFO] API Success: https://api.line.me/v2/bot/message/push (HTTP 200)
+[2025-09-08 22:57:53] [User Ub6a845fbf97c7a00b03b616c16525a82 requested registration] registration_request

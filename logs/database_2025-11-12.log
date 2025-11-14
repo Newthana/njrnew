@@ -1,0 +1,605 @@
+[2025-11-12 12:17:16] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 12:18:24] Update query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'login_count' in 'field list' SQL: UPDATE users SET last_login = NOW(), login_count = login_count + 1 WHERE id = ?
+[2025-11-12 12:18:24] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 12:18:24] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:17:12] Update query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'login_count' in 'field list' SQL: UPDATE users SET last_login = NOW(), login_count = login_count + 1 WHERE id = ?
+[2025-11-12 13:17:12] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:17:12] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:20:34] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:20:34] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:24:06] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:24:06] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:24:10] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:28:22] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:30:31] Update query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'login_count' in 'field list' SQL: UPDATE users SET last_login = NOW(), login_count = login_count + 1 WHERE id = ?
+[2025-11-12 13:30:31] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:30:31] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:30:37] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 't.contract_end_date' in 'field list' SQL: 
+    SELECT t.*, r.room_number, r.room_type, r.monthly_rent,
+           DATE_FORMAT(t.move_in_date, '%d/%m/%Y') as formatted_move_in,
+           DATE_FORMAT(t.contract_end_date, '%d/%m/%Y') as formatted_contract_end,
+           DATEDIFF(t.contract_end_date, CURDATE()) as days_until_contract_end
+    FROM tenants t
+    LEFT JOIN rooms r ON t.room_id = r.id
+    
+    ORDER BY t.created_at DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:30:43] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:30:56] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:30:57] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:33:08] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:33:11] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:33:12] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:38:13] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:44:55] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:49:57] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:50:02] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:51:55] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:51:56] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT b.*, 
+           t.first_name, t.last_name, t.phone,
+           r.room_number, r.room_type,
+           b.water_amount, b.electric_amount, b.other_charges,
+           DATE_FORMAT(b.due_date, '%d/%m/%Y') as formatted_due_date,
+           DATEDIFF(CURDATE(), b.due_date) as days_overdue
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+    ORDER BY b.created_at DESC, b.due_date DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:51:56] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT COUNT(*) as total
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+
+[2025-11-12 13:51:56] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'bill_year' in 'where clause' SQL: 
+    SELECT 
+        COUNT(*) as total_bills,
+        SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) as paid_bills,
+        SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) as pending_bills,
+        SUM(CASE WHEN status = 'overdue' THEN 1 ELSE 0 END) as overdue_bills,
+        SUM(CASE WHEN status = 'paid' THEN total_amount ELSE 0 END) as total_paid,
+        SUM(CASE WHEN status IN ('pending', 'overdue') THEN total_amount ELSE 0 END) as total_outstanding
+    FROM bills
+    WHERE bill_year = ?
+
+[2025-11-12 13:51:59] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:53:03] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:53:09] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT b.*, 
+           t.first_name, t.last_name, t.phone,
+           r.room_number, r.room_type,
+           b.water_amount, b.electric_amount, b.other_charges,
+           DATE_FORMAT(b.due_date, '%d/%m/%Y') as formatted_due_date,
+           DATEDIFF(CURDATE(), b.due_date) as days_overdue
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+    ORDER BY b.created_at DESC, b.due_date DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:53:09] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT COUNT(*) as total
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+
+[2025-11-12 13:53:09] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'bill_year' in 'where clause' SQL: 
+    SELECT 
+        COUNT(*) as total_bills,
+        SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) as paid_bills,
+        SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) as pending_bills,
+        SUM(CASE WHEN status = 'overdue' THEN 1 ELSE 0 END) as overdue_bills,
+        SUM(CASE WHEN status = 'paid' THEN total_amount ELSE 0 END) as total_paid,
+        SUM(CASE WHEN status IN ('pending', 'overdue') THEN total_amount ELSE 0 END) as total_outstanding
+    FROM bills
+    WHERE bill_year = ?
+
+[2025-11-12 13:53:10] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:53:11] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:53:50] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 't.contract_end_date' in 'field list' SQL: 
+    SELECT t.*, r.room_number, r.room_type, r.monthly_rent,
+           DATE_FORMAT(t.move_in_date, '%d/%m/%Y') as formatted_move_in,
+           DATE_FORMAT(t.contract_end_date, '%d/%m/%Y') as formatted_contract_end,
+           DATEDIFF(t.contract_end_date, CURDATE()) as days_until_contract_end
+    FROM tenants t
+    LEFT JOIN rooms r ON t.room_id = r.id
+    
+    ORDER BY t.created_at DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:53:52] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:53:52] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:53:54] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 13:53:54] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 13:53:54] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 't.contract_end_date' in 'field list' SQL: 
+    SELECT t.*, r.room_number, r.room_type, r.monthly_rent,
+           DATE_FORMAT(t.move_in_date, '%d/%m/%Y') as formatted_move_in,
+           DATE_FORMAT(t.contract_end_date, '%d/%m/%Y') as formatted_contract_end,
+           DATEDIFF(t.contract_end_date, CURDATE()) as days_until_contract_end
+    FROM tenants t
+    LEFT JOIN rooms r ON t.room_id = r.id
+    
+    ORDER BY t.created_at DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:53:55] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT b.*, 
+           t.first_name, t.last_name, t.phone,
+           r.room_number, r.room_type,
+           b.water_amount, b.electric_amount, b.other_charges,
+           DATE_FORMAT(b.due_date, '%d/%m/%Y') as formatted_due_date,
+           DATEDIFF(CURDATE(), b.due_date) as days_overdue
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+    ORDER BY b.created_at DESC, b.due_date DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:53:55] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT COUNT(*) as total
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+
+[2025-11-12 13:53:55] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'bill_year' in 'where clause' SQL: 
+    SELECT 
+        COUNT(*) as total_bills,
+        SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) as paid_bills,
+        SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) as pending_bills,
+        SUM(CASE WHEN status = 'overdue' THEN 1 ELSE 0 END) as overdue_bills,
+        SUM(CASE WHEN status = 'paid' THEN total_amount ELSE 0 END) as total_paid,
+        SUM(CASE WHEN status IN ('pending', 'overdue') THEN total_amount ELSE 0 END) as total_outstanding
+    FROM bills
+    WHERE bill_year = ?
+
+[2025-11-12 13:53:57] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.payment_type' in 'field list' SQL: SELECT 
+        p.payment_type,
+        COUNT(*) as count,
+        COALESCE(SUM(CASE WHEN p.status = 'completed' THEN p.amount ELSE 0 END), 0) as total_amount
+     FROM payments p
+     WHERE DATE_FORMAT(p.payment_date, '%Y-%m') = ?
+     GROUP BY p.payment_type
+     ORDER BY total_amount DESC
+[2025-11-12 13:53:57] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.tenant_id' in 'on clause' SQL: SELECT 
+        p.*,
+        CONCAT(t.first_name, ' ', t.last_name) as tenant_name,
+        r.room_number
+     FROM payments p
+     LEFT JOIN tenants t ON p.tenant_id = t.id
+     LEFT JOIN rooms r ON t.room_id = r.id
+     WHERE p.status = 'completed'
+     ORDER BY p.payment_date DESC, p.created_at DESC
+     LIMIT 5
+[2025-11-12 13:54:00] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:54:02] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:54:03] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:55:02] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:55:37] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT id FROM settings WHERE id = 1
+[2025-11-12 13:55:37] Insert query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'settings' at line 1 SQL: settings
+[2025-11-12 13:55:37] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:55:42] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:56:34] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:56:47] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:56:53] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:56:55] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT b.*, 
+           t.first_name, t.last_name, t.phone,
+           r.room_number, r.room_type,
+           b.water_amount, b.electric_amount, b.other_charges,
+           DATE_FORMAT(b.due_date, '%d/%m/%Y') as formatted_due_date,
+           DATEDIFF(CURDATE(), b.due_date) as days_overdue
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+    ORDER BY b.created_at DESC, b.due_date DESC
+    LIMIT 20 OFFSET 0
+
+[2025-11-12 13:56:55] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.bill_year' in 'where clause' SQL: 
+    SELECT COUNT(*) as total
+    FROM bills b
+    LEFT JOIN tenants t ON b.tenant_id = t.id
+    LEFT JOIN rooms r ON b.room_id = r.id
+    WHERE b.bill_year = ?
+
+[2025-11-12 13:56:55] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'bill_year' in 'where clause' SQL: 
+    SELECT 
+        COUNT(*) as total_bills,
+        SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) as paid_bills,
+        SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) as pending_bills,
+        SUM(CASE WHEN status = 'overdue' THEN 1 ELSE 0 END) as overdue_bills,
+        SUM(CASE WHEN status = 'paid' THEN total_amount ELSE 0 END) as total_paid,
+        SUM(CASE WHEN status IN ('pending', 'overdue') THEN total_amount ELSE 0 END) as total_outstanding
+    FROM bills
+    WHERE bill_year = ?
+
+[2025-11-12 13:56:57] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:56:58] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:57:06] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 13:57:07] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:57:09] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:58:21] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 13:58:45] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 13:59:03] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 14:01:32] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 14:01:32] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 14:13:41] SelectOne query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'paid_date' in 'where clause' SQL: SELECT COALESCE(SUM(total_amount), 0) as income FROM bills 
+     WHERE status = 'paid' AND MONTH(paid_date) = MONTH(CURDATE()) 
+     AND YEAR(paid_date) = YEAR(CURDATE())
+[2025-11-12 14:13:41] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.paid_date' in 'field list' SQL: SELECT 
+        'payment' as type, 
+        CONCAT(t.first_name, ' ', t.last_name) as description,
+        r.room_number,
+        b.total_amount as amount,
+        b.paid_date as created_at
+     FROM bills b
+     JOIN tenants t ON b.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE b.status = 'paid' AND b.paid_date >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     UNION ALL
+     
+     SELECT 
+        'maintenance' as type,
+        CONCAT(t.first_name, ' ', t.last_name, ': ', LEFT(mr.description, 50)) as description,
+        r.room_number,
+        NULL as amount,
+        mr.created_at
+     FROM maintenance_requests mr
+     JOIN tenants t ON mr.tenant_id = t.id
+     JOIN rooms r ON t.room_id = r.id
+     WHERE mr.created_at >= DATE_SUB(NOW(), INTERVAL 7 DAY)
+     
+     ORDER BY created_at DESC
+     LIMIT 10
+[2025-11-12 14:13:45] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.room_id' in 'on clause' SQL: SELECT 
+        r.room_number,
+        r.room_type,
+        COALESCE(SUM(b.total_amount), 0) as total_income,
+        COUNT(b.id) as bill_count
+     FROM rooms r
+     LEFT JOIN bills b ON r.id = b.room_id AND b.status = 'paid'
+       AND DATE_FORMAT(b.updated_at, '%Y') = ?
+     GROUP BY r.id, r.room_number, r.room_type
+     ORDER BY total_income DESC
+     LIMIT 10
+[2025-11-12 14:13:46] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.payment_type' in 'field list' SQL: SELECT 
+        p.payment_type,
+        COUNT(*) as count,
+        COALESCE(SUM(CASE WHEN p.status = 'completed' THEN p.amount ELSE 0 END), 0) as total_amount
+     FROM payments p
+     WHERE DATE_FORMAT(p.payment_date, '%Y-%m') = ?
+     GROUP BY p.payment_type
+     ORDER BY total_amount DESC
+[2025-11-12 14:13:46] Select query failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.tenant_id' in 'on clause' SQL: SELECT 
+        p.*,
+        CONCAT(t.first_name, ' ', t.last_name) as tenant_name,
+        r.room_number
+     FROM payments p
+     LEFT JOIN tenants t ON p.tenant_id = t.id
+     LEFT JOIN rooms r ON t.room_id = r.id
+     WHERE p.status = 'completed'
+     ORDER BY p.payment_date DESC, p.created_at DESC
+     LIMIT 5
+[2025-11-12 14:13:49] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1
+[2025-11-12 14:13:52] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 14:15:14] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT id FROM settings WHERE id = 1
+[2025-11-12 14:15:14] Insert query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'settings' at line 1 SQL: settings
+[2025-11-12 14:15:14] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT * FROM settings WHERE id = 1
+[2025-11-12 14:15:23] SelectOne query failed: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'dormitory_management.settings' doesn't exist SQL: SELECT line_channel_access_token, line_channel_secret, line_enabled FROM settings LIMIT 1

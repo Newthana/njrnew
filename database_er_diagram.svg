@@ -1,0 +1,210 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .table { fill: #f8f9fa; stroke: #333; stroke-width: 2; }
+      .table-header { fill: #007bff; }
+      .table-text { font-family: Arial, sans-serif; font-size: 12px; fill: #333; }
+      .table-header-text { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; fill: white; }
+      .relationship { stroke: #666; stroke-width: 2; fill: none; }
+      .pk { fill: #ffd700; }
+      .fk { fill: #90ee90; }
+    </style>
+  </defs>
+  
+  <!-- Users Table -->
+  <g id="users">
+    <rect class="table" x="50" y="50" width="150" height="120"/>
+    <rect class="table-header" x="50" y="50" width="150" height="30"/>
+    <text class="table-header-text" x="125" y="70" text-anchor="middle">users</text>
+    <text class="table-text" x="60" y="95">🔑 id (PK)</text>
+    <text class="table-text" x="60" y="110">username</text>
+    <text class="table-text" x="60" y="125">password</text>
+    <text class="table-text" x="60" y="140">email</text>
+    <text class="table-text" x="60" y="155">created_at</text>
+  </g>
+  
+  <!-- Rooms Table -->
+  <g id="rooms">
+    <rect class="table" x="300" y="50" width="150" height="150"/>
+    <rect class="table-header" x="300" y="50" width="150" height="30"/>
+    <text class="table-header-text" x="375" y="70" text-anchor="middle">rooms</text>
+    <text class="table-text" x="310" y="95">🔑 id (PK)</text>
+    <text class="table-text" x="310" y="110">room_number</text>
+    <text class="table-text" x="310" y="125">room_type</text>
+    <text class="table-text" x="310" y="140">monthly_rent</text>
+    <text class="table-text" x="310" y="155">deposit</text>
+    <text class="table-text" x="310" y="170">status</text>
+    <text class="table-text" x="310" y="185">created_at</text>
+  </g>
+  
+  <!-- Tenants Table -->
+  <g id="tenants">
+    <rect class="table" x="550" y="50" width="150" height="180"/>
+    <rect class="table-header" x="550" y="50" width="150" height="30"/>
+    <text class="table-header-text" x="625" y="70" text-anchor="middle">tenants</text>
+    <text class="table-text" x="560" y="95">🔑 id (PK)</text>
+    <text class="table-text" x="560" y="110">🔗 room_id (FK)</text>
+    <text class="table-text" x="560" y="125">first_name</text>
+    <text class="table-text" x="560" y="140">last_name</text>
+    <text class="table-text" x="560" y="155">phone</text>
+    <text class="table-text" x="560" y="170">email</text>
+    <text class="table-text" x="560" y="185">id_card</text>
+    <text class="table-text" x="560" y="200">move_in_date</text>
+    <text class="table-text" x="560" y="215">created_at</text>
+  </g>
+  
+  <!-- Contracts Table -->
+  <g id="contracts">
+    <rect class="table" x="800" y="50" width="150" height="150"/>
+    <rect class="table-header" x="800" y="50" width="150" height="30"/>
+    <text class="table-header-text" x="875" y="70" text-anchor="middle">contracts</text>
+    <text class="table-text" x="810" y="95">🔑 id (PK)</text>
+    <text class="table-text" x="810" y="110">🔗 tenant_id (FK)</text>
+    <text class="table-text" x="810" y="125">start_date</text>
+    <text class="table-text" x="810" y="140">end_date</text>
+    <text class="table-text" x="810" y="155">deposit_amount</text>
+    <text class="table-text" x="810" y="170">status</text>
+    <text class="table-text" x="810" y="185">created_at</text>
+  </g>
+  
+  <!-- Meter Readings Table -->
+  <g id="meter_readings">
+    <rect class="table" x="50" y="250" width="150" height="150"/>
+    <rect class="table-header" x="50" y="250" width="150" height="30"/>
+    <text class="table-header-text" x="125" y="270" text-anchor="middle">meter_readings</text>
+    <text class="table-text" x="60" y="295">🔑 id (PK)</text>
+    <text class="table-text" x="60" y="310">🔗 room_id (FK)</text>
+    <text class="table-text" x="60" y="325">reading_date</text>
+    <text class="table-text" x="60" y="340">water_previous</text>
+    <text class="table-text" x="60" y="355">water_current</text>
+    <text class="table-text" x="60" y="370">electric_previous</text>
+    <text class="table-text" x="60" y="385">electric_current</text>
+  </g>
+  
+  <!-- Bills Table -->
+  <g id="bills">
+    <rect class="table" x="300" y="250" width="150" height="180"/>
+    <rect class="table-header" x="300" y="250" width="150" height="30"/>
+    <text class="table-header-text" x="375" y="270" text-anchor="middle">bills</text>
+    <text class="table-text" x="310" y="295">🔑 id (PK)</text>
+    <text class="table-text" x="310" y="310">🔗 tenant_id (FK)</text>
+    <text class="table-text" x="310" y="325">🔗 meter_reading_id (FK)</text>
+    <text class="table-text" x="310" y="340">bill_month</text>
+    <text class="table-text" x="310" y="355">rent_amount</text>
+    <text class="table-text" x="310" y="370">water_amount</text>
+    <text class="table-text" x="310" y="385">electric_amount</text>
+    <text class="table-text" x="310" y="400">total_amount</text>
+    <text class="table-text" x="310" y="415">created_at</text>
+  </g>
+  
+  <!-- Payments Table -->
+  <g id="payments">
+    <rect class="table" x="550" y="250" width="150" height="150"/>
+    <rect class="table-header" x="550" y="250" width="150" height="30"/>
+    <text class="table-header-text" x="625" y="270" text-anchor="middle">payments</text>
+    <text class="table-text" x="560" y="295">🔑 id (PK)</text>
+    <text class="table-text" x="560" y="310">🔗 bill_id (FK)</text>
+    <text class="table-text" x="560" y="325">payment_date</text>
+    <text class="table-text" x="560" y="340">amount</text>
+    <text class="table-text" x="560" y="355">payment_method</text>
+    <text class="table-text" x="560" y="370">status</text>
+    <text class="table-text" x="560" y="385">created_at</text>
+  </g>
+  
+  <!-- Maintenance Requests Table -->
+  <g id="maintenance_requests">
+    <rect class="table" x="800" y="250" width="150" height="150"/>
+    <rect class="table-header" x="800" y="250" width="150" height="30"/>
+    <text class="table-header-text" x="875" y="270" text-anchor="middle">maintenance_requests</text>
+    <text class="table-text" x="810" y="295">🔑 id (PK)</text>
+    <text class="table-text" x="810" y="310">🔗 tenant_id (FK)</text>
+    <text class="table-text" x="810" y="325">title</text>
+    <text class="table-text" x="810" y="340">description</text>
+    <text class="table-text" x="810" y="355">status</text>
+    <text class="table-text" x="810" y="370">priority</text>
+    <text class="table-text" x="810" y="385">created_at</text>
+  </g>
+  
+  <!-- LINE Users Table -->
+  <g id="line_users">
+    <rect class="table" x="50" y="500" width="150" height="120"/>
+    <rect class="table-header" x="50" y="500" width="150" height="30"/>
+    <text class="table-header-text" x="125" y="520" text-anchor="middle">line_users</text>
+    <text class="table-text" x="60" y="545">🔑 id (PK)</text>
+    <text class="table-text" x="60" y="560">🔗 tenant_id (FK)</text>
+    <text class="table-text" x="60" y="575">line_user_id</text>
+    <text class="table-text" x="60" y="590">display_name</text>
+    <text class="table-text" x="60" y="605">created_at</text>
+  </g>
+  
+  <!-- Notifications Table -->
+  <g id="notifications">
+    <rect class="table" x="300" y="500" width="150" height="150"/>
+    <rect class="table-header" x="300" y="500" width="150" height="30"/>
+    <text class="table-header-text" x="375" y="520" text-anchor="middle">notifications</text>
+    <text class="table-text" x="310" y="545">🔑 id (PK)</text>
+    <text class="table-text" x="310" y="560">🔗 tenant_id (FK)</text>
+    <text class="table-text" x="310" y="575">title</text>
+    <text class="table-text" x="310" y="590">message</text>
+    <text class="table-text" x="310" y="605">type</text>
+    <text class="table-text" x="310" y="620">is_read</text>
+    <text class="table-text" x="310" y="635">created_at</text>
+  </g>
+  
+  <!-- Relationships -->
+  <!-- Rooms to Tenants (1:1) -->
+  <line class="relationship" x1="450" y1="125" x2="550" y2="125"/>
+  <text class="table-text" x="500" y="120" text-anchor="middle">1:1</text>
+  
+  <!-- Tenants to Contracts (1:1) -->
+  <line class="relationship" x1="700" y1="125" x2="800" y2="125"/>
+  <text class="table-text" x="750" y="120" text-anchor="middle">1:1</text>
+  
+  <!-- Rooms to Meter Readings (1:N) -->
+  <line class="relationship" x1="375" y1="200" x2="375" y2="250"/>
+  <line class="relationship" x1="375" y1="250" x2="200" y2="250"/>
+  <line class="relationship" x1="200" y1="250" x2="200" y2="310"/>
+  <text class="table-text" x="285" y="245" text-anchor="middle">1:N</text>
+  
+  <!-- Tenants to Bills (1:N) -->
+  <line class="relationship" x1="625" y1="230" x2="625" y2="250"/>
+  <line class="relationship" x1="625" y1="250" x2="450" y2="250"/>
+  <line class="relationship" x1="450" y1="250" x2="450" y2="310"/>
+  <text class="table-text" x="535" y="245" text-anchor="middle">1:N</text>
+  
+  <!-- Meter Readings to Bills (1:1) -->
+  <line class="relationship" x1="200" y1="325" x2="300" y2="325"/>
+  <text class="table-text" x="250" y="320" text-anchor="middle">1:1</text>
+  
+  <!-- Bills to Payments (1:N) -->
+  <line class="relationship" x1="450" y1="340" x2="550" y2="340"/>
+  <text class="table-text" x="500" y="335" text-anchor="middle">1:N</text>
+  
+  <!-- Tenants to Maintenance Requests (1:N) -->
+  <line class="relationship" x1="700" y1="140" x2="875" y2="140"/>
+  <line class="relationship" x1="875" y1="140" x2="875" y2="250"/>
+  <text class="table-text" x="785" y="195" text-anchor="middle">1:N</text>
+  
+  <!-- Tenants to LINE Users (1:1) -->
+  <line class="relationship" x1="625" y1="230" x2="625" y2="450"/>
+  <line class="relationship" x1="625" y1="450" x2="125" y2="450"/>
+  <line class="relationship" x1="125" y1="450" x2="125" y2="500"/>
+  <text class="table-text" x="375" y="445" text-anchor="middle">1:1</text>
+  
+  <!-- Tenants to Notifications (1:N) -->
+  <line class="relationship" x1="625" y1="230" x2="625" y2="470"/>
+  <line class="relationship" x1="625" y1="470" x2="375" y2="470"/>
+  <line class="relationship" x1="375" y1="470" x2="375" y2="500"/>
+  <text class="table-text" x="500" y="465" text-anchor="middle">1:N</text>
+  
+  <!-- Legend -->
+  <g id="legend">
+    <rect class="table" x="1000" y="500" width="150" height="100"/>
+    <rect class="table-header" x="1000" y="500" width="150" height="30"/>
+    <text class="table-header-text" x="1075" y="520" text-anchor="middle">Legend</text>
+    <text class="table-text" x="1010" y="545">🔑 Primary Key</text>
+    <text class="table-text" x="1010" y="560">🔗 Foreign Key</text>
+    <text class="table-text" x="1010" y="575">1:1 One to One</text>
+    <text class="table-text" x="1010" y="590">1:N One to Many</text>
+  </g>
+</svg>

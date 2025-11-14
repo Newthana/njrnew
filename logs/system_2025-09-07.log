@@ -1,0 +1,29 @@
+[2025-09-07 00:01:41] [ERROR] [WARNING] Trying to access array offset on value of type bool in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 30
+[2025-09-07 00:01:41] [ERROR] [WARNING] Trying to access array offset on value of type bool in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 37
+[2025-09-07 00:01:41] [ERROR] [WARNING] Trying to access array offset on value of type bool in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 44
+[2025-09-07 00:01:41] [ERROR] [UNKNOWN] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 140
+[2025-09-07 00:01:41] [ERROR] [WARNING] Trying to access array offset on value of type bool in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 165
+[2025-09-07 00:01:41] [ERROR] [WARNING] Trying to access array offset on value of type bool in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 168
+[2025-09-07 00:01:41] [ERROR] [UNKNOWN] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 168
+[2025-09-07 00:01:41] [ERROR] Uncaught exception: array_slice(): Argument #1 ($array) must be of type array, bool given in /Applications/MAMP/htdocs/projectLinebook/admin/reports/index.php on line 337
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 382
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 383
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 383
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "amount" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 387
+[2025-09-07 00:24:55] [ERROR] [UNKNOWN] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 387
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 382
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 383
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "bill_type" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 383
+[2025-09-07 00:24:55] [ERROR] [WARNING] Undefined array key "amount" in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 387
+[2025-09-07 00:24:55] [ERROR] [UNKNOWN] number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /Applications/MAMP/htdocs/projectLinebook/admin/reports/overdue.php on line 387
+[2025-09-07 00:25:36] [ERROR] Uncaught exception: count(): Argument #1 ($value) must be of type Countable|array, bool given in /Applications/MAMP/htdocs/projectLinebook/admin/meters/index.php on line 83
+[2025-09-07 00:29:51] [ERROR] [UNKNOWN] htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /Applications/MAMP/htdocs/projectLinebook/admin/rooms/edit.php on line 308
+[2025-09-07 01:08:44] [ERROR] [WARNING] Trying to access array offset on value of type null in /Applications/MAMP/htdocs/projectLinebook/admin/bills/payment.php on line 699
+[2025-09-07 01:08:44] [ERROR] [WARNING] Trying to access array offset on value of type null in /Applications/MAMP/htdocs/projectLinebook/admin/bills/payment.php on line 699
+[2025-09-07 01:08:44] [ERROR] [WARNING] Trying to access array offset on value of type null in /Applications/MAMP/htdocs/projectLinebook/admin/bills/payment.php on line 706
+[2025-09-07 01:08:44] [ERROR] [WARNING] Trying to access array offset on value of type null in /Applications/MAMP/htdocs/projectLinebook/admin/bills/payment.php on line 706
+[2025-09-07 14:56:43] [ERROR] [WARNING] Undefined array key "room_id" in /Applications/MAMP/htdocs/projectLinebook/admin/maintenance/edit.php on line 246
+[2025-09-07 14:56:43] [ERROR] [WARNING] Undefined array key "room_id" in /Applications/MAMP/htdocs/projectLinebook/admin/maintenance/edit.php on line 246
+[2025-09-07 14:56:43] [ERROR] [WARNING] Undefined array key "room_id" in /Applications/MAMP/htdocs/projectLinebook/admin/maintenance/edit.php on line 246
+[2025-09-07 14:56:43] [ERROR] [WARNING] Undefined array key "room_id" in /Applications/MAMP/htdocs/projectLinebook/admin/maintenance/edit.php on line 246
+[2025-09-07 14:56:43] [ERROR] [WARNING] Undefined array key "room_id" in /Applications/MAMP/htdocs/projectLinebook/admin/maintenance/edit.php on line 246

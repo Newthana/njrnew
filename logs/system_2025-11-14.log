@@ -1,0 +1,25 @@
+[2025-11-14 10:26:22] [INFO] User login: admin (ID: 1)
+[2025-11-14 10:26:39] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:26:43] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:44:56] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:48:44] [WARNING] Failed login attempt: admin (Attempt: 1)
+[2025-11-14 10:48:48] [INFO] User login: admin (ID: 1)
+[2025-11-14 10:48:57] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:50:37] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:50:51] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 299
+[2025-11-14 10:50:51] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 428
+[2025-11-14 10:51:33] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-14 10:56:00] [INFO] User login: admin (ID: 1)
+[2025-11-14 11:18:30] [ERROR] [UNKNOWN] htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\projectLinebook\admin\rooms\edit.php on line 347
+[2025-11-14 11:18:41] [ERROR] [UNKNOWN] htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\projectLinebook\admin\rooms\edit.php on line 347
+[2025-11-14 11:26:02] [WARNING] Failed login attempt: admin (Attempt: 1)
+[2025-11-14 11:26:07] [INFO] User login: admin (ID: 1)
+[2025-11-14 11:33:34] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 299
+[2025-11-14 11:33:34] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 428
+[2025-11-14 11:33:37] [ERROR] Uncaught exception: count(): Argument #1 ($value) must be of type Countable|array, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\overdue.php on line 305
+[2025-11-14 11:34:14] [ERROR] Uncaught exception: count(): Argument #1 ($value) must be of type Countable|array, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\overdue.php on line 305
+[2025-11-14 11:34:28] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 299
+[2025-11-14 11:34:28] [ERROR] [WARNING] foreach() argument must be of type array|object, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\income.php on line 428
+[2025-11-14 11:37:38] [ERROR] Uncaught exception: Call to undefined function verifySignature() in C:\xampp\htdocs\projectLinebook\webhook.php on line 31
+[2025-11-14 11:56:11] [ERROR] Uncaught exception: count(): Argument #1 ($value) must be of type Countable|array, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\overdue.php on line 305
+[2025-11-14 11:56:17] [ERROR] Uncaught exception: count(): Argument #1 ($value) must be of type Countable|array, bool given in C:\xampp\htdocs\projectLinebook\admin\reports\overdue.php on line 305

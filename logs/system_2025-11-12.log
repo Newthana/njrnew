@@ -1,0 +1,11 @@
+[2025-11-12 12:18:24] [INFO] User login: admin (ID: 1)
+[2025-11-12 13:17:12] [INFO] User login: admin (ID: 1)
+[2025-11-12 13:28:22] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-12 13:30:05] [WARNING] Failed login attempt: admin (Attempt: 1)
+[2025-11-12 13:30:16] [WARNING] Failed login attempt: admin (Attempt: 2)
+[2025-11-12 13:30:31] [INFO] User login: admin (ID: 1)
+[2025-11-12 13:30:57] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-12 13:53:03] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-12 13:54:00] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-12 13:59:03] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
+[2025-11-12 14:15:23] [ERROR] Uncaught exception: Missing required LINE configuration: LINE_CHANNEL_ACCESS_TOKEN in C:\xampp\htdocs\projectLinebook\line\config.php on line 108
